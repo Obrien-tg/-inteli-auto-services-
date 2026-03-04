@@ -96,6 +96,16 @@
       <p class="mt-2 text-slate-200">Alternate phone: <a class="font-semibold text-white underline decoration-blue-400 underline-offset-4" href="tel:+27760717723">+27 76 071 7723</a></p>
       <p class="mt-2 text-slate-200">Email: <a class="font-semibold text-white underline decoration-blue-400 underline-offset-4" href="mailto:gwanyanya1@yahoo.com?subject=Inteli%20Auto%20Services%20Enquiry">info@inteliautoservices.co.za</a></p>
       <p class="mt-2 text-slate-200">Based in Steelpoort, mobile across Limpopo.</p>
+      <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="mt-6 grid gap-3 sm:grid-cols-2">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hidden">
+          <label>Don’t fill this out if you're human: <input name="bot-field"></label>
+        </p>
+        <input name="name" type="text" required placeholder="Your Name" class="w-full rounded-lg border border-slate-700 bg-slate-900 px-4 py-3 text-white placeholder:text-slate-400 focus:border-blue-500 focus:outline-none">
+        <input name="phone" type="tel" required placeholder="Phone Number" class="w-full rounded-lg border border-slate-700 bg-slate-900 px-4 py-3 text-white placeholder:text-slate-400 focus:border-blue-500 focus:outline-none">
+        <textarea name="message" required rows="4" placeholder="Tell us what electrical issue you have" class="w-full rounded-lg border border-slate-700 bg-slate-900 px-4 py-3 text-white placeholder:text-slate-400 focus:border-blue-500 focus:outline-none sm:col-span-2"></textarea>
+        <button type="submit" class="inline-flex items-center justify-center rounded-xl bg-blue-600 px-6 py-3 font-semibold text-white transition hover:scale-105 hover:bg-blue-700 sm:col-span-2">Send Enquiry</button>
+      </form>
       <div class="mt-6">
         <a class="inline-flex items-center justify-center rounded-xl bg-emerald-600 px-6 py-3 font-semibold text-white transition hover:scale-105 hover:bg-emerald-700" href="https://wa.me/27734261436?text=Hi%20Makanaka,%20I%20need%20auto%20electrical%20help%20in%20Steelpoort" target="_blank" rel="noopener noreferrer">WhatsApp Makanaka</a>
       </div>
